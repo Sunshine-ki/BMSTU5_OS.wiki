@@ -5,7 +5,7 @@
 | [Билет 1](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/01) |  ⛔ |
 | [Билет 2](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/02) |  ⛔ |
 | [Билет 3](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/03) |  ⛔ |
-| [Билет 4](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/04) |  ⛔ |
+| [Билет 2. <br />1. Тупики: Обнаружение тупиков для повторно используемых ресурсов методом редукции графа, способы представления графа, алгоритмы обнаружения тупиков. Пример анализа состояние системы редукции графа. Методы восстановления работоспособности системы. <br /> 2. Задача "Обедающие философы" — модели распределения ресурсов вычислительной системы. Множественные семафоры UNIX: системные вызовы, поддержка в системе, пример использования из лабораторной "производство-потребление"](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/02) |  ⛔ |
 | [Билет 5](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/05) |  ⛔ |
 | [Билет 6](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/06) |  ⛔ |
 | [Билет 7](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/07) |  ⛔ |
