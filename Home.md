@@ -1,1 +1,30 @@
-# Экзамен 2020
+# Экзамен
+
+| Билет | Готовность |
+| ------ | ------ |
+| [Билет 1](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/01) |  ⛔ |
+| [Билет 2](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/02) |  ⛔ |
+| [Билет 3](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/03) |  ⛔ |
+| [Билет 4](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/04) |  ⛔ |
+| [Билет 5](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/05) |  ⛔ |
+| [Билет 6](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/06) |  ⛔ |
+| [Билет 7](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/07) |  ⛔ |
+| [Билет 8](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/08) |  ⛔ |
+| [Билет 9](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/09) |  ⛔ |
+| [Билет 10](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/10) |  ⛔ |
+| [Билет 11](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/11) |  ⛔ |
+| [Билет 12](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/12) |  ⛔ |
+| [Билет 13](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/13) |  ⛔ |
+| [Билет 14](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/14) |  ⛔ |
+| [Билет 15](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/15) |  ⛔ |
+| [Билет 16](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/16) |  ⛔ |
+| [Билет 17](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/17) |  ⛔ |
+| [Билет 18](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/18) |  ⛔ |
+| [Билет 19](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/19) |  ⛔ |
+| [Билет 20](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/20) |  ⛔ |
+| [Билет 21](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/21) |  ⛔ |
+| [Билет 22](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/22) |  ⛔ |
+| [Билет 23](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/23) |  ⛔ |
+| [Билет 24](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/24) |  ⛔ |
+| [Билет 25](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/25) |  ⛔ |
+
