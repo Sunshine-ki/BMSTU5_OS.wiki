@@ -17,7 +17,7 @@
 | [Билет 13](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/13) |  ⛔ |
 | [Билет 14](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/14) |  ⛔ |
 | [Билет 15](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/15) |  ⛔ |
-| [Билет 16](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/16) |  ⛔ |
+| [Билет 16<br />1. Взаимодействие параллельных процессов: проблемы; монопольный доступ и взаимоисключение; взаимодействие в распределенных системах - особенности; централизованный алгоритм, распределенный алгоритм; синхронизация логических часов (алгоритм Лампорта)<br />2. Процессы в UNIX: системные вызовы fork(), exec(), wait(), signal() - примеры из лабораторных работ.](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/16) |  ⛔ |
 | [Билет 17](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/17) |  ⛔ |
 | [Билет 18](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/18) |  ⛔ |
 | [Билет 19](https://github.com/Sunshine-ki/BMSTU5_OS/wiki/19) |  ⛔ |
